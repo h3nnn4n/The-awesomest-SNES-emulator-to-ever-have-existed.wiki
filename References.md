@@ -5,3 +5,7 @@
 
 # Memory Mapping
 - [Wikibooks SNES Memory Map](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_memory_map) - Complete and recently reviewed document on SNES's memory map, ROM types and ROM / Cartridge headers.
+
+# Others
+- [SNES Accuracy Tests](http://tasvideos.org/EmulatorResources/SNESAccuracyTests.html) - Table of test roms and their status on popular emulators
+- [Nocash SNES docs](http://problemkaputt.de/fullsnes.htm) - Nocash's docs on the SNES
